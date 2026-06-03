@@ -30,8 +30,17 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files (can opt-in for committing if needed)
+# env files — NEVER commit credentials
 .env*
+fastapi/.env
+
+# python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+fastapi/.venv/
 
 # vercel
 .vercel
